@@ -1,0 +1,75 @@
+# Arquivos de Saída e Logs
+*.log
+logs/
+instala-log.txt
+instalacao-log.txt
+
+# Arquivos de Sistema Windows
+Thumbs.db
+*.lnk
+Desktop.ini
+$RECYCLE.BIN/
+System Volume Information/
+
+# Arquivos Temporários
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Arquivos de Configuração Pessoal
+.env
+.env.local
+config.local.json
+config.personal.json
+
+# IDE e Editores
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+
+# PowerShell
+*.ps1xml
+*.pssc
+*.psc1
+*.history
+
+# Python (se aplicável)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node (se aplicável)
+node_modules/
+.npm
+
+# Arquivos de Build
+dist/
+build/
+*.egg-info/
+
+# Arquivos Locais Não Versionados
+local/
+private/
+secrets/
+.local/
+
+# Git
+.gitmodules
+
+# Macros Office
+*.xlsm
+*.docm
+
+# Comprimidos
+*.zip
+*.rar
+*.7z
+
+# Relatórios de Antivírus
+quarantine/
+
+# Cache do Windows
+*.cache
